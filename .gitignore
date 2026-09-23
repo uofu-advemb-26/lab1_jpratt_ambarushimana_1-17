@@ -1,3 +1,5 @@
 hello.txt
-main.i
 firmware.elf
+*.i
+*.s
+*.o
