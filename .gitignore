@@ -1,0 +1,5 @@
+hello.txt
+firmware.elf
+*.i
+*.s
+*.o
